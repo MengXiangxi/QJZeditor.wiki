@@ -10,9 +10,11 @@
 
 | 项目       	|                要求               	|
 |------------	|:---------------------------------:	|
-| 操作系统   	| Windows 10-64bit, Mac OS X 已测试 	|
+| 操作系统   	| Windows 10-64bit, Mac OS X 已测试\* 	|
 | 编译器     	|         python 2.7.5 以上         	|
 | Telnet终端 	|        FTerm，CTerm，Welly        	|
+
+\* Ubuntu+FQTerm测试通过。FQTerm的参数同FTerm。
 
 考虑到跨平台和便利性，该程序用Python 2.7开发。目前的Mac发行版自带python编译器，Windows可能需要手动下载并安装python编译器。如果你是Windows用户且无法运行后缀名为.py的程序，请下载安装python编译器：
 
